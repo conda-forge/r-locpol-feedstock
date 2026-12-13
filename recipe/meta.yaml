@@ -3,7 +3,7 @@
 
 package:
   name: r-locpol
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a904922419446a9d5b7fc4040de98ecd05655f67b1a9e6925f1d503ba6db4303
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
